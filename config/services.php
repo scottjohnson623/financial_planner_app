@@ -37,4 +37,8 @@ return [
         ],
     ],
 
+    'mufg' => [
+        'key' => env('MUFG_KEY'),
+        'secret' => env('MUFG_SECRET'),
+    ],
 ];
